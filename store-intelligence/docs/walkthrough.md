@@ -2,11 +2,11 @@
 
 This document provides links and details to access the working prototype/demo dashboard of your **Apex Retail Store Intelligence Platform**.
 
-## 🚀 Cloud Deployment (Render)
-The application includes a `render.yaml` configuration for containerized deployment on Render:
+## 🚀 Live Cloud Deployment (Permanent & 24/7)
+The application has been successfully deployed to Render and is running in the cloud. It does not depend on your local machine and will remain online 24/7 for reviewers:
 
-* **Dashboard Route**: `/dashboard`
-* **API Health Check**: `/health`
+* **Live Dashboard Link**: [https://apex-retail-ms0r.onrender.com/dashboard](https://apex-retail-ms0r.onrender.com/dashboard)
+* **API Health Check**: [https://apex-retail-ms0r.onrender.com/health](https://apex-retail-ms0r.onrender.com/health)
 
 ---
 
